@@ -355,15 +355,6 @@ Service health check for monitoring and load balancer probes.
 
 <div align="center">
 
-| Metric | Score |
-|---|---|
-| **Accuracy** | *See evaluation run* |
-| **F1-Score (Macro)** | *See evaluation run* |
-| **Precision** | *See evaluation run* |
-| **Recall** | *See evaluation run* |
-
-<br/>
-
 **Confusion Matrix — Test Set**
 
 <img src="confusion_matrix_Test Data.png" alt="Confusion Matrix" width="480"/>
@@ -453,13 +444,13 @@ curl -X POST http://localhost:5000/predict \
 
 <div align="center">
 
-**Omar Hatem**
+**Omar Hatem Mohamed**
 
 🎓 Computer Science Student — Modern Academy for Computer Science, Cairo, Egypt
 💼 ML Engineer · MLOps Enthusiast · Production Systems Builder
 
 [![GitHub](https://img.shields.io/badge/GitHub-omarhatem44-181717?style=for-the-badge&logo=github)](https://github.com/omarhatem44)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/omar-hatem-44)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/omar-hatem-mohamed)
 
 </div>
 
